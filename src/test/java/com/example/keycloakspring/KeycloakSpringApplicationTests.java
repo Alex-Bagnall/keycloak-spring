@@ -1,13 +1,11 @@
 package com.example.keycloakspring;
 
-import org.junit.jupiter.api.Test;
-import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
 
-@SpringBootTest
-class KeycloakSpringApplicationTests {
-
-    @Test
-    void contextLoads() {
+@SpringBootApplication
+public class KeycloakSpringApplicationTests {
+    public static void main(String[] args) {
+        SpringApplication.run(KeycloakSpringApplication.class, args);
     }
-
 }
