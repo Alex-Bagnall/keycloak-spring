@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: keycloak-spring
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8080/realms/Autotrader
+
+server:
+  port: 8090
